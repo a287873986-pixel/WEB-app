@@ -1,0 +1,8 @@
+{
+  "name": "web-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal web app",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "bash start.sh" }
+}
